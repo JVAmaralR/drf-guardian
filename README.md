@@ -132,27 +132,6 @@ DRF_GUARDIAN = {
 
 ---
 
-## 🗺️ Roadmap
-
-### Phase 1: Core Authentication (Current)
-- [x] User registration with validation
-- [x] Dynamic field configuration
-- [x] Support for any User model
-- [ ] JWT login system
-- [ ] Token refresh endpoint
-
-### Phase 2: Password Management
-- [ ] Password reset request
-- [ ] Email with reset token
-- [ ] Password reset confirmation
-
-### Phase 3: Social Authentication
-- [ ] Google OAuth
-- [ ] Facebook OAuth
-- [ ] GitHub OAuth
-
----
-
 ## 🧪 Development
 
 ### Setup Development Environment
